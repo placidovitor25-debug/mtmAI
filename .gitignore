@@ -1,0 +1,122 @@
+# =====================================
+# PYTHON
+# =====================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Ambientes virtuais
+venv/
+env/
+.venv/
+ENV/
+
+# Cache e testes
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# =====================================
+# VARIÁVEIS DE AMBIENTE E SEGURANÇA
+# =====================================
+.env
+.env.*
+!.env.example
+
+# Chaves e certificados
+*.pem
+*.key
+*.crt
+
+# =====================================
+# FLASK
+# =====================================
+instance/
+.webassets-cache/
+
+# =====================================
+# VÍDEOS E PROCESSAMENTO DE IA
+# =====================================
+uploads/
+videos/
+processed_videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Modelos de inteligência artificial
+*.tflite
+*.task
+*.onnx
+*.pt
+*.pth
+*.h5
+*.pb
+
+# Arquivos temporários de processamento
+temp/
+tmp/
+frames/
+*.npy
+*.npz
+
+# =====================================
+# NODE.JS / FRONTEND
+# =====================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Builds
+dist/
+build/
+
+# =====================================
+# IDEs E EDITORES
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =====================================
+# SISTEMA OPERACIONAL
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# BANCO DE DADOS
+# =====================================
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+
+# =====================================
+# LOGS
+# =====================================
+*.log
+logs/
+
+# =====================================
+# DOCUMENTAÇÃO TEMPORÁRIA
+# =====================================
+*.tmp
+*.bak
+*.old
+.DS_Store

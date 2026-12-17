@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101110">
+  <title>Criar conta — Muay Thai Master AI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <header class="auth-header"><a class="brand" href="index.html" aria-label="Muay Thai Master AI, página inicial"><span class="brand-wordmark">MTMAI</span></a><a class="back-link" href="index.html">← Voltar ao início</a></header>
+  <main class="auth-layout">
+    <section class="auth-aside"><p class="eyebrow"><span class="status-dot"></span> SUA JORNADA COMEÇA AQUI</p><h1>Treine com intenção.<br><span>Evolua no seu ritmo.</span></h1><p>Crie seu espaço para acompanhar treinos, analisar movimentos e construir sua própria trajetória no Muay Thai.</p><div class="auth-aside-mark">M<span>.</span></div></section>
+    <section class="auth-card">
+      <p class="eyebrow">NOVO POR AQUI?</p><h2>Crie sua conta</h2><p class="auth-subtitle">Preencha seus dados para começar.</p>
+      <form class="auth-form" data-auth-form>
+        <label for="name">Nome completo</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Como podemos te chamar?" required>
+        <label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required>
+        <label for="password">Senha</label><input id="password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="Mínimo de 8 caracteres" required>
+        <button class="button button-green button-full" type="submit">Criar conta <span aria-hidden="true">↗</span></button>
+        <p class="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">Já tem uma conta? <a href="login.html">Entrar</a></p>
+      <p class="prototype-note">Protótipo de interface: o cadastro ainda não está conectado ao backend.</p>
+    </section>
+  </main>
+  <script src="js/auth.js" defer></script>
+</body>
+</html>

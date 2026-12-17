@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101110">
+  <title>Dashboard — Muay Thai Master AI</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="app-page">
+  <header class="app-topbar">
+    <a class="brand" href="index.html" aria-label="Muay Thai Master AI, página inicial"><span class="brand-wordmark">MTMAI</span></a>
+    <div class="topbar-right"><span class="prototype-pill">PRÉVIA</span><a class="user-chip" href="login.html"><span class="avatar">A</span><span>Atleta</span><span aria-hidden="true">⌄</span></a></div>
+  </header>
+  <div class="app-layout">
+    <aside class="app-sidebar">
+      <p class="sidebar-label">MENU</p>
+      <nav class="app-nav" aria-label="Menu do aplicativo">
+        <a class="active" href="dashboard.html"><span>⌂</span> Visão geral</a>
+        <a href="analise/analise.html"><span>⌁</span> Analisar movimento</a>
+        <a href="resultados.html"><span>◷</span> Resultados</a>
+      </nav>
+      <div class="sidebar-bottom"><span class="sidebar-emblem">M<span>.</span></span><p>Treine com intenção.<br><span>Evolua no seu ritmo.</span></p><a href="index.html">← Voltar ao site</a></div>
+    </aside>
+    <main class="app-main">
+      <div class="app-heading"><div><p class="eyebrow">QUARTA-FEIRA, DIA DE TREINO</p><h1>Seu espaço de evolução<span>.</span></h1><p class="muted">Um resumo da sua jornada no Muay Thai.</p></div><a class="button button-green" href="analise/analise.html">Nova análise <span aria-hidden="true">↗</span></a></div>
+      <div class="notice-banner"><span>i</span><p>Esta é uma prévia da interface. As análises e os dados reais serão exibidos quando o backend estiver conectado.</p></div>
+      <section class="stat-grid" aria-label="Resumo de atividade">
+        <article class="stat-card"><div class="stat-head"><span>Análises realizadas</span><span class="stat-icon">⌁</span></div><strong>12</strong><small><span class="green-text">+3</span> neste mês</small></article>
+        <article class="stat-card"><div class="stat-head"><span>Tempo de treino</span><span class="stat-icon">◷</span></div><strong>08<span class="stat-unit">h</span> 45<span class="stat-unit">m</span></strong><small>nos últimos 30 dias</small></article>
+        <article class="stat-card"><div class="stat-head"><span>Sequência atual</span><span class="stat-icon">✳</span></div><strong>4 <span class="stat-unit">dias</span></strong><small>consistência constrói evolução</small></article>
+      </section>
+      <section class="content-grid">
+        <article class="panel progress-panel">
+          <div class="panel-heading"><div><p class="eyebrow">CONSTÂNCIA EM MOVIMENTO</p><h2>Sua atividade</h2></div><span class="period-select">Últimos 7 dias <span aria-hidden="true">⌄</span></span></div>
+          <div class="chart-wrap" role="img" aria-label="Gráfico demonstrativo de atividade semanal">
+            <div class="chart-y-labels"><span>4</span><span>3</span><span>2</span><span>1</span><span>0</span></div>
+            <div class="chart"><div class="chart-grid-lines"><i></i><i></i><i></i><i></i><i></i></div><svg viewBox="0 0 640 180" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b9f28c" stop-opacity=".22"/><stop offset="1" stop-color="#b9f28c" stop-opacity="0"/></linearGradient></defs><path class="chart-area" d="M0 140 C55 133 65 100 118 115 S198 148 246 88 S325 110 370 79 S443 99 492 53 S565 70 640 20 L640 180 L0 180 Z"/><path class="chart-line" d="M0 140 C55 133 65 100 118 115 S198 148 246 88 S325 110 370 79 S443 99 492 53 S565 70 640 20"/></svg><div class="chart-x-labels"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></div>
+          </div>
+          <p class="chart-footnote">Dados ilustrativos para apresentação do dashboard.</p>
+        </article>
+        <article class="panel next-panel"><p class="eyebrow">PRÓXIMO PASSO</p><div class="next-icon">↗</div><h2>Transforme um treino em aprendizado.</h2><p>Escolha um vídeo e prepare sua próxima análise de movimento.</p><a class="button button-green button-full" href="analise/analise.html">Analisar um vídeo <span aria-hidden="true">↗</span></a><span class="next-decoration">MM</span></article>
+      </section>
+      <section class="panel recent-panel"><div class="panel-heading"><div><p class="eyebrow">SEU HISTÓRICO</p><h2>Análises recentes</h2></div><a class="text-link" href="resultados.html">Ver todas <span aria-hidden="true">↗</span></a></div>
+        <div class="table-wrap"><table><thead><tr><th>SESSÃO</th><th>DATA</th><th>DURAÇÃO</th><th>STATUS</th><th></th></tr></thead><tbody>
+          <tr><td><span class="session-thumb">⌁</span><span class="session-name">Treino de manopla</span></td><td>12 jun, 2025</td><td>00:42</td><td><span class="status-tag">Concluída</span></td><td><a class="row-link" href="resultados.html" aria-label="Ver resultado de Treino de manopla">↗</a></td></tr>
+          <tr><td><span class="session-thumb">⌁</span><span class="session-name">Sequência de chutes</span></td><td>09 jun, 2025</td><td>01:15</td><td><span class="status-tag">Concluída</span></td><td><a class="row-link" href="resultados.html" aria-label="Ver resultado de Sequência de chutes">↗</a></td></tr>
+          <tr><td><span class="session-thumb">⌁</span><span class="session-name">Movimentação básica</span></td><td>06 jun, 2025</td><td>00:58</td><td><span class="status-tag">Concluída</span></td><td><a class="row-link" href="resultados.html" aria-label="Ver resultado de Movimentação básica">↗</a></td></tr>
+        </tbody></table></div>
+      </section>
+      <footer class="app-footer"><span>Muay Thai Master AI <span class="brand-light">/</span> Sua jornada, em movimento.</span><span>PRÉVIA DE INTERFACE</span></footer>
+    </main>
+  </div>
+</body>
+</html>
